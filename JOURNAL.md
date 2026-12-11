@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 1 | 12h | 2 |
+| Week 5 | Tier 1 | 12.52h | 2 |
 
 ## Contents
 
@@ -41,7 +41,7 @@ I completely forgot about this week until literally today which is the very last
 
 ### 2026-11-08: I started and finished the firmware and updated the schematic. I troubleshooted the firmware a lot and I had to test it against the ESP32-S3 Dev Module. At first I was testing it with a raspberry pi p
 
-**5h**
+**5.52h**
 
 I started and finished the firmware and updated the schematic. I troubleshooted the firmware a lot and I had to test it against the ESP32-S3 Dev Module. At first I was testing it with a raspberry pi pico board (I didn't notice) and I couldn't figure out why it wasn't giving me an error. Then I went to google and found out that you have to select the board that you're going to be using. I was actually still getting an error which I just couldn't figure out. That's when I realized that I didn't have enough storage for any mp3 files. After that, I adjusted my code, and found a better ESP32 module with more storage so that I could actually play things on it. After that, I had to redo my schematic and all the wiring with the footprint for the new ESP32 module. After all that, I fixed a couple of final DRC errors before finally it was done! I had to assign every single pin and code the firmware accounting for the all the parts.
 
