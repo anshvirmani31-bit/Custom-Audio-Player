@@ -10,12 +10,12 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 1 | 11h | 2 |
+| Week 5 | Tier 1 | 12h | 2 |
 
 ## Contents
 
 1. [2026-11-08: I completely forgot about this week until literally today which is the very last day however I just had a crazy lock in sesssion. I worked for seven hours on designing my schematic and pcb. I had 76 l](#2026-11-08-i-completely-forgot-about-this-week-until-literal)
-2. [2026-11-08: I started and finished the firmware and updated the schematic. I trouble shooted the firmware a lot and I had to test it against the ESP32-S3 Dev Module. I had to assign every single pin and code the](#2026-11-08-i-started-and-finished-the-firmware-and-updated-t)
+2. [2026-11-08: I started and finished the firmware and updated the schematic. I troubleshooted the firmware a lot and I had to test it against the ESP32-S3 Dev Module. At first I was testing it with a raspberry pi p](#2026-11-08-i-started-and-finished-the-firmware-and-updated-t)
 
 ## Design
 
@@ -39,11 +39,11 @@ I completely forgot about this week until literally today which is the very last
 
 ![Screenshot 2026-11-08 at 3.42.14 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/d3b38be8158da9de5d4916f7d661468be030b9aa6907d72a38b71e6c59577dd9.png)
 
-### 2026-11-08: I started and finished the firmware and updated the schematic. I trouble shooted the firmware a lot and I had to test it against the ESP32-S3 Dev Module. I had to assign every single pin and code the
+### 2026-11-08: I started and finished the firmware and updated the schematic. I troubleshooted the firmware a lot and I had to test it against the ESP32-S3 Dev Module. At first I was testing it with a raspberry pi p
 
-**4h**
+**5h**
 
-I started and finished the firmware and updated the schematic. I trouble shooted the firmware a lot and I had to test it against the ESP32-S3 Dev Module. I had to assign every single pin and code the firmware accounting for the all the parts. I also had to make sure that there was enough storage for an MP3 File.
+I started and finished the firmware and updated the schematic. I troubleshooted the firmware a lot and I had to test it against the ESP32-S3 Dev Module. At first I was testing it with a raspberry pi pico board (I didn't notice) and I couldn't figure out why it wasn't giving me an error. Then I went to google and found out that you have to select the board that you're going to be using. I was actually still getting an error which I just couldn't figure out. That's when I realized that I didn't have enough storage for any mp3 files. After that, I adjusted my code, and found a better ESP32 module with more storage so that I could actually play things on it. After that, I had to redo my schematic and all the wiring with the footprint for the new ESP32 module. After all that, I fixed a couple of final DRC errors before finally it was done! I had to assign every single pin and code the firmware accounting for the all the parts.
 
 ![Screenshot 2026-11-08 at 3.49.43 PM](https://halflife.hackclub-assets.com/sessions/qTtidBuXeN0WTgEZedL39OkEOO1J2MXX/b5be6699482bb429b99004ab25c937aefcb26ad536eb83a6df38ac6e79a30193.png)
 
