@@ -39,15 +39,15 @@ This is a small audio file player with it's own standalone speaker based of an E
 ## PCB
 
 ### Full Pcb
-<img width="782" height="679" alt="Screenshot 2026-11-08 at 10 13 12 PM" src="https://github.com/user-attachments/assets/7923b23c-8288-4234-a2b4-8d1f5e97fb5a" />
+<img width="770" height="727" alt="Screenshot 2026-12-20 at 4 23 19 PM" src="https://github.com/user-attachments/assets/4fcf3571-69fe-41a9-888a-83f446ee0749" />
 
 ### 3D View
 
 #### Front
-<img width="583" height="539" alt="Screenshot 2026-11-08 at 10 32 10 PM" src="https://github.com/user-attachments/assets/bae3fdbe-ef16-41c9-96e7-f74ff2eb10de" />
+<img width="632" height="580" alt="Screenshot 2026-12-20 at 4 42 28 PM" src="https://github.com/user-attachments/assets/12fa4b18-9b48-48e1-bc55-5cb9373ed9f8" />
 
 #### Back
-<img width="609" height="589" alt="Screenshot 2026-11-08 at 10 32 38 PM" src="https://github.com/user-attachments/assets/a5875da5-8c2d-41c0-b94c-7406eb604b22" />
+<img width="459" height="413" alt="Screenshot 2026-12-20 at 4 42 52 PM" src="https://github.com/user-attachments/assets/858cecd8-45c3-49d0-bacd-f8eba20361cc" />
 
 # BOM
 
