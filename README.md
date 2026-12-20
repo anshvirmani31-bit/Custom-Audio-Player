@@ -1,5 +1,5 @@
 # Custom-Audio-Player
-Plays custom audio when you touch/click certain parts and things. The auido files it plays must be compressed as there is no external sd card slot, it is based of an esp32
+Plays custom audio when you touch/click certain parts and things. The audio files it plays must be compressed as there is no external sd card slot, it is based of an esp32. When touched, the capacitive touch pads trigger a selected file to be played, there are a total of 5 capacitive touch pads, meaning up to 5 individual audio files can be stored. The rotary encoder controls the volume, and clicking the rotary encoder mutes/unmutes the current track. Finally, the cherry mx switch plays/pauses the current track and the oled screen shows the current volume percentage.
 
 # What is it?
 
